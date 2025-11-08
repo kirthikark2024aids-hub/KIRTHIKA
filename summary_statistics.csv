@@ -1,0 +1,2 @@
+Total_Customers,Churn_Rate,Avg_Retention_Days,Avg_Monthly_Spend,High_Risk_Customers,Medium_Risk_Customers,Low_Risk_Customers
+1000,0.994,72.31397391363612,79.11585324423757,0,1000,0
